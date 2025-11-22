@@ -1,4 +1,4 @@
-# Example.py
+
 # اليوم الأول: سكريبت صغير يحسب سعر منتجات
 
 product_name = "Laptop"
